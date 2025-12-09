@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>北歐風出席紀錄</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('sw.js');
+  });
+}
+</script>
+</head>
+<body>
+<header class="topbar">
+  <h1>出席紀錄</h1>
+</header>
+
+<main>
+  <div id="list"></div>
+  <button id="saveBtn" class="saveBtn">儲存結果</button>
+  <div id="msg" class="msg"></div>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name":"出席紀錄",
+  "short_name":"出席",
+  "start_url":"index.html",
+  "display":"standalone",
+  "background_color":"#FFFFFF",
+  "theme_color":"#FFFFFF",
+  "icons":[]
+}
